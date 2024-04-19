@@ -11,7 +11,7 @@ This plugin contains:
 Userview Menu
 
 ### Overview
-Shows Calendar in browser. This plugin is using [FullCalendar](https://fullcalendar.io/docs) to make a calendar.
+Displays calendar by day, week, month, year. This plugin is using [FullCalendar](https://fullcalendar.io/docs) to make a calendar.
 ![Calendar Plugin](https://github.com/kinnara-digital-studio/kecak-plugins-calendar/assets/163828168/67c479b8-78ca-4062-a0fd-82cc1e1e61fa)
 
 ### Plugin Properties
